@@ -10,7 +10,7 @@ Akses cepat menuju papan manajemen tugas, bahan ajar, dan instrumen evaluasi pro
 
 | Komponen | Platform | Tautan Akses | Keterangan |
 | :--- | :--- | :--- | :--- |
-| **Kanban Board** | GitHub Projects | [Buka Kanban Board]([URL-GitHub-Projects]) | Pemantauan progres tugas & status ACC |
+| **Kanban Board** | GitHub Projects | [Buka Kanban Board](https://github.com/users/ajasaqil05/projects/1) | Pemantauan progres tugas & status ACC |
 | **Materi & Slide Presentasi** | Canva / PPT | [Buka Slide Presentasi]([URL-Canva-atau-GDrive]) | Desain visual materi, studi kasus & simulasi |
 | **Pre-Test (Kognitif)** | Google Forms / Quizizz | [Buka Pre-Test]([URL-Pre-Test]) | 5–10 soal pemahaman awal siswa |
 | **Post-Test (Kognitif)** | Google Forms / Quizizz | [Buka Post-Test]([URL-Post-Test]) | 5–10 soal evaluasi pemahaman akhir siswa |
