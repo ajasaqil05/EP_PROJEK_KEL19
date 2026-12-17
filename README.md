@@ -11,7 +11,7 @@ Akses cepat menuju papan manajemen tugas, bahan ajar, dan instrumen evaluasi pro
 | Komponen | Platform | Tautan Akses | Keterangan |
 | :--- | :--- | :--- | :--- |
 | **Kanban Board** | GitHub Projects | [Buka Kanban Board](https://github.com/users/ajasaqil05/projects/1) | Pemantauan progres tugas & status ACC |
-| **Materi & Slide Presentasi** | Canva / PPT | [Buka Slide Presentasi]([URL-Canva-atau-GDrive]) | Desain visual materi, studi kasus & simulasi |
+| **Materi & Slide Presentasi** | PPT | [Buka Slide Presentasi](https://docs.google.com/presentation/d/1r67YMxEu6FxRnT5Chknnt9NmUGmwWW6Y/edit?usp=drive_link&ouid=111019190677049474724&rtpof=true&sd=true) | Desain visual materi, studi kasus & simulasi |
 | **Pre-Test (Kognitif)** | Google Forms / Quizizz | [Buka Pre-Test](https://docs.google.com/forms/d/e/1FAIpQLSen3D_pqI0QX4M36TXzrltkoJXWpr20qbOWgyOcCGki2Z6wBQ/viewform) | 5–10 soal pemahaman awal siswa |
 | **Post-Test (Kognitif)** | Google Forms / Quizizz | [Buka Post-Test](https://forms.gle/5E4zo9Cju9Zd4VtU7) | 5–10 soal evaluasi pemahaman akhir siswa |
 | **Kuisioner Kepuasan (Afektif)** | Google Forms | [Buka Kuisioner Evaluasi](https://forms.gle/vNo5U9Y2uccNjmL8A) | 5 pertanyaan skala Likert (1–5) |
